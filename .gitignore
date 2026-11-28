@@ -1,0 +1,10 @@
+# 忽略 macOS 与编辑器杂项
+.DS_Store
+*.swp
+__pycache__/
+.ipynb_checkpoints/
+
+# 大数据文件不入库（在 data/ 放下载脚本）
+*.bag
+*.rosbag
+data/raw/
