@@ -21,10 +21,10 @@
 
 ## ④ 生成 SSH 密钥（2 分钟）
 
-终端（或 Git Bash）执行，引号内换成你的邮箱：
+终端（或 Git Bash）执行，引号内换成**学生本人的邮箱**（仅作标签，不要求与 GitHub 注册邮箱一致）：
 
 ```bash
-ssh-keygen -t ed25519 -C "你的邮箱"
+ssh-keygen -t ed25519 -C "学生本人的邮箱"
 ```
 
 - 出现 `Enter file in which to save the key` → **直接回车**（用默认位置）；
