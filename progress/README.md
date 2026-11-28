@@ -2,14 +2,14 @@
 
 每位学生在个人目录下提交进展报告（命名：`YYYY-MM-DD-主题.md`），提交后更新本表自己那一行。
 
-| 学生 | 目录 | 研究方向 | 最新报告 | 更新日期 | 当前阶段 |
-|---|---|---|---|---|---|
-| Wan Hao | `wanhao/` | 待填写 | — | — | 待填写 |
-| Liu Zhenyu | `liuzhenyu/` | 待填写 | — | — | 待填写 |
-| Ren Yang | `renyang/` | 待填写 | — | — | 待填写 |
-| Pan Hongwei | `panhongwei/` | 待填写 | — | — | 待填写 |
-| Zhang Jiaqi | `zhangjiaqi/` | 待填写 | — | — | 待填写 |
-| Wu MingXuan | `wumingxuan/` | 待填写 | — | — | 待填写 |
+| 学生 | 年级 | 目录 | 研究方向 | 最新报告 | 更新日期 | 当前阶段 |
+|---|---|---|---|---|---|---|
+| Wan Hao | 2025 | `2025-wanhao/` | 待填写 | — | — | 待填写 |
+| Liu Zhenyu | 2025 | `2025-liuzhenyu/` | 待填写 | — | — | 待填写 |
+| Ren Yang | 2025 | `2025-renyang/` | 待填写 | — | — | 待填写 |
+| Pan Hongwei | 2026 | `2026-panhongwei/` | 待填写 | — | — | 待填写 |
+| Zhang Jiaqi | 2026 | `2026-zhangjiaqi/` | 待填写 | — | — | 待填写 |
+| Wu MingXuan | 2026 | `2026-wumingxuan/` | 待填写 | — | — | 待填写 |
 
 ## 在研方向参考
 
